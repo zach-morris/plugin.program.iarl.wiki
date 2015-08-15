@@ -31,7 +31,8 @@ The following settings are available for each _individual_ Archive.  You can edi
 - Update Download Path:  This option will edit the save location for files you download from the Archive.
 
 - Update Post DL Action:  This option will allow you to select specific actions that can be taken after a file is downloaded.  Current options for this are as follows:
-* Unzip:  If the file downloaded is a zip file, this option will unzip the file post download.
+
+-* Unzip:  If the file downloaded is a zip file, this option will unzip the file post download.
 
 - Update Launcher:  NOT YET IMPLEMENTED.  This option will allow you to change the launcher used for launching games.  Default is utilizing RetroPlayer within Kodi, but you can select the option to use an external launcher as well.  If external launcher is selected, the External Launcher Command (See Optino Below) must be updated to define the external command.
 
