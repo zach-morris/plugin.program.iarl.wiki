@@ -1,13 +1,7 @@
 IARL General Help
 ==========================
-Info
--------------
 
-Are you interested in having a large game collection, but not interested in storing all that data on your computer?  _Then IARL is for you!_  The Internet Archive ROM Launcher sources game data from the internet and launches the games using Kodi as the front-end.
 
-IARL uses xml files to provide the information for Games on the [Internet Archive](https://archive.org).  The database can also provide media for each Game (Fanart / Boxart / Snapshots / Trailer / etc).   You can use the xml files I've created or create your own.  Instructions on how to create your own lists, and where to put your files can be found here.
-
-----------
 
 IARL Addon Settings
 -------------------
