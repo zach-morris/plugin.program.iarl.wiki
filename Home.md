@@ -1,4 +1,4 @@
-IARL General Help
+General Help
 ==========================
 
 
