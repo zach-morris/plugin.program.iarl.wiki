@@ -59,6 +59,8 @@ The xml files which define what games are listed for each archive follow the sta
 				</game>
 		</datafile>`
 
-Tags listed in %{color:blue}BLUE% are required in the xml file.  All other values are optional.
+Tag definitions are as follows.  Note some tags are required within the file:
 
- - %{color:blue}emu_name%:  Required.  The name of the Game System / Emulator
+| XML Tag        | Required / Optional           | Description  |
+| ------------- |:-------------:| -----:|
+| emu_name      | Required | The name of the game system / emulator |
