@@ -6,11 +6,15 @@ Overview
 You can create your own game lists for use with this addon by following the xml format below.  After you've created your file, simply save it to the following location:
 /PATH_TO_KODI_ADDONS/addons/plugin.program.iarl/resources/data/dat_files/
 
+In order to create your own list, it's probably easiest to start with one of the [available xml files](https://github.com/zach-morris/plugin.program.iarl/tree/master/resources/data/dat_files) and edit as you see fit.
+
 The list will show up in Kodi the next time the addon is started.
 
 Schema
 -------------------
-The xml files which define what games are listed for each archive follow the standard MAME listxml format, but it adds a lot of extra media information used only by this plugin.  In order to create your own list, it's probably easiest to start with one of the [available xml files](https://github.com/zach-morris/plugin.program.iarl/tree/master/resources/data/dat_files) and edit as you see fit.  The schema used, along with information for each xml tag is as follows:
+The xml files which define what games are listed for each archive follow the standard MAME listxml format, but it adds a lot of extra media information used only by this plugin.
+
+The schema used, along with information for each xml tag is as follows:
 
 	`		<datafile>
 				<header>
