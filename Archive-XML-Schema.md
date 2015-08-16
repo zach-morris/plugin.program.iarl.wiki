@@ -64,3 +64,4 @@ Tag definitions are as follows.  Note some tags are required within the file:
 | XML Tag        | Required / Optional           | Description  |
 | :-------------: |:-------------:| :-----:|
 | emu_name      | Required | The name of the game system / emulator |
+| emu_parser      | Required | The xml parser to use to parse the xml file.  The two currently available are  the [No Intro](https://github.com/zach-morris/plugin.program.iarl/blob/master/resources/data/NoIntro_parser.xml) parser, and [MAME](https://github.com/zach-morris/plugin.program.iarl/blob/master/resources/data/MAME_parser.xml) parser|
