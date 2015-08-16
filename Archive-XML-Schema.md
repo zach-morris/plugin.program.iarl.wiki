@@ -62,5 +62,5 @@ The xml files which define what games are listed for each archive follow the sta
 Tag definitions are as follows.  Note some tags are required within the file:
 
 | XML Tag        | Required / Optional           | Description  |
-| ------------- |:-------------:| -----:|
+| :-------------: |:-------------:| :-----:|
 | emu_name      | Required | The name of the game system / emulator |
