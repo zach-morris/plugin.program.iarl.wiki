@@ -6,6 +6,7 @@ General Help
 IARL Addon Settings
 -------------------
 The following settings are available by selecting add-on settings in Kodi (pressing C or right-clicking on the add-on name within Kodi, then selecting Addon Settings)
+![Settings #1](https://raw.githubusercontent.com/zach-morris/plugin.program.iarl/master/support/media/settings_image_1.jpg)
 
 - Cache ROM Lists After Parsing:  Recommended.  Enabling this setting will cache the archive list after it's loaded the first time.  This will save time after you browse the list later.
 
@@ -23,6 +24,7 @@ The following settings are available by selecting add-on settings in Kodi (press
 Game Archive XML Settings
 -------------------
 The following settings are available for each _individual_ Archive.  You can edit these options by selecting the desired Game Archive, then bringing up the context menu in Kodi (pressing C or right-clicking on the Archive XML name within Kodi).  Note that editing these values will actually write the option to your archive XML file.  For large XML files, this can take some time to edit, so be sure you want to change the value!
+![Setting #2](https://raw.githubusercontent.com/zach-morris/plugin.program.iarl/master/support/media/settings_image_2.jpg)
 
 - Update Download Path:  This option will edit the save location for files you download from the Archive.
 
