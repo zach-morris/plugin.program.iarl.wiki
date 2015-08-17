@@ -18,7 +18,7 @@ The following settings are available by selecting add-on settings in Kodi (press
 
 - Temporary Download Folder Size:  Changing this setting will allow you to modify how large the temporary ROM download folder is.  Note, this does not effect the size of other folders you select for downloading ROMs.  Selecting 0 will enable the addon to only download the necessary files for the game selected.
 
-- Eternal Launchers>Retroarch Executable:  Setting to point to the [RetroArch](http://www.libretro.com/index.php/downloads/) installation on the current computer.  This is used for launching games with the external program.
+- External Launchers>Retroarch Executable:  Setting to point to the [RetroArch](http://www.libretro.com/index.php/downloads/) installation on the current computer.  This is used for launching games with the external program.
 
 
 Game Archive XML Settings
