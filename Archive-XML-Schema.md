@@ -70,3 +70,21 @@ Tag definitions are as follows.  Note some tags are required within the file:
 | emu_name      | Required | The name of the game system / emulator |
 | emu_parser      | Required | The xml parser to use to parse the xml file.  The two currently available are  the [No Intro](https://github.com/zach-morris/plugin.program.iarl/blob/master/resources/data/NoIntro_parser.xml) parser, and [MAME](https://github.com/zach-morris/plugin.program.iarl/blob/master/resources/data/MAME_parser.xml) parser|
 | emu_description | Required | Description of the game system / emulator |
+| emu_category | Required | Categorization of the game system / emulator, used for sorting within Kodi |
+| emu_version | Required | Version value for your xml file - no specific format required |
+| emu_date | Required | Date value for your xml file - mm/dd/yyyy |
+| emu_author | Required | Author for the xml file or the internet archive |
+| emu_homepage | Required | Web URL for the xml file author or the internet archive |
+| emu_baseurl | Required | This is the base URL for the rom files.  For example, if the full web URL to a ROM within the archive is:  http://archive.org/download/GAME%20COLLECTION/GAME%20COLLECTION.zip%2FGAME_ROM.zip, then the base URL would be:
+http://archive.org/download/GAME%20COLLECTION/GAME%20COLLECTION.zip%2F
+Note the URL quoting should match exactly what the archive provides in a normal web browser |
+| emu_launcher | Required | Default is:  retroplayer, secondary option is:  external, however this value can be modified within the addon |
+| emu_ext_launch_cmd | Required | Default is:  none, secondary option would be the command line text used to launch the ROM using the desired program.  Further wildcard values available for the external command are:  %APP_PATH% - the path to the executable on your computer replaced when executed in the addon, %ROM_PATH% - the ROM path variable, replaced when executed in the addon |
+| emu_downloadpath | Required | Default is:  default, secondary option is the path location on the computer to save files to.  This value can be modified within the addon |
+| emu_postdlaction | Required | Default is:  none, secondary option is set within the addon |
+| emu_comment | Required | Comment viewed as plot in Kodi for the archive |
+| emu_thumb | Required | Thumbnail image used for the archive |
+| emu_banner | Required | Banner image used for the archive |
+| emu_fanart | Required | Fanart image used for the archive |
+| emu_logo | Required | Logo image used for the archive |
+| emu_trailer | Required | YouTube ID value for the trailer used for the archive |
