@@ -8,9 +8,9 @@ IARL Addon Settings
 The following settings are available by selecting add-on settings in Kodi (pressing C or right-clicking on the add-on name within Kodi, then selecting Addon Settings)
 ![Settings #1](https://raw.githubusercontent.com/zach-morris/plugin.program.iarl/master/support/media/settings_image_1.jpg)
 
-- Cache ROM Lists After Parsing:  Recommended.  Enabling this setting will cache the archive list after it's loaded the first time.  This will save time after you browse the list later.
+- Cache ROM Lists After Parsing:  Recommended.  Enabling this setting will cache the archive list after it's loaded the first time.  This will save time when you browse the list later.
 
-- Clean ROM Names:  Enabling this setting will get rid of spurious information in the ROM title (such as BETA, USA, JP, etc)
+- Clean ROM Names:  Enabling this setting will get rid of spurious information in the ROM title (such as BETA, USA, WORLD, JP, etc)
 
 - Number of Items Per Page:  Changing this setting will allow you to change the number of items per page
 
