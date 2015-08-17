@@ -75,9 +75,7 @@ Tag definitions are as follows.  Note some tags are required within the file:
 | emu_date | Required | Date value for your xml file - mm/dd/yyyy |
 | emu_author | Required | Author for the xml file or the internet archive |
 | emu_homepage | Required | Web URL for the xml file author or the internet archive |
-| emu_baseurl | Required | This is the base URL for the rom files.  For example, if the full web URL to a ROM within the archive is:  http://archive.org/download/GAME%20COLLECTION/GAME%20COLLECTION.zip%2FGAME_ROM.zip, then the base URL would be:
-http://archive.org/download/GAME%20COLLECTION/GAME%20COLLECTION.zip%2F
-Note the URL quoting should match exactly what the archive provides in a normal web browser |
+| emu_baseurl | Required | This is the base URL for the rom files.  For example, if the full web URL to a ROM within the archive is:  http://archive.org/download/GAME%20COLLECTION/GAME%20COLLECTION.zip%2FGAME_ROM.zip, then the base URL would be:  http://archive.org/download/GAME%20COLLECTION/GAME%20COLLECTION.zip%2F   Note the URL quoting should match exactly what the archive provides in a normal web browser |
 | emu_launcher | Required | Default is:  retroplayer, secondary option is:  external, however this value can be modified within the addon |
 | emu_ext_launch_cmd | Required | Default is:  none, secondary option would be the command line text used to launch the ROM using the desired program.  Further wildcard values available for the external command are:  %APP_PATH% - the path to the executable on your computer replaced when executed in the addon, %ROM_PATH% - the ROM path variable, replaced when executed in the addon |
 | emu_downloadpath | Required | Default is:  default, secondary option is the path location on the computer to save files to.  This value can be modified within the addon |
