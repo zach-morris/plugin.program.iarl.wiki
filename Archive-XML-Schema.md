@@ -93,7 +93,7 @@ Emulator XML Tags:
 
 
 ROM XML Tags:
-ROM XML Tags
+
 | XML Tag        | Required / Optional           | Description  |
 | :------------- |:-------------| :-----|
 | game name="ROM NAME"      | Required | The name of the game |
