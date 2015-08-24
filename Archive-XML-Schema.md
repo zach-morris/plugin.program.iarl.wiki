@@ -64,6 +64,8 @@ The schema used, along with information for each xml tag is as follows:
 		</datafile>`
 
 Tag definitions are as follows.  Note some tags are required within the file:
+
+
 Emulator XML Tags:
 
 | XML Tag        | Required / Optional           | Description  |
@@ -91,3 +93,20 @@ Emulator XML Tags:
 
 
 ROM XML Tags:
+ROM XML Tags
+| XML Tag        | Required / Optional           | Description  |
+| :------------- |:-------------| :-----|
+| game name="ROM NAME"      | Required | The name of the game |
+| description    | Required | The name or a description of the game to be listed in the archive |
+| plot    | Optional | Game description / plot to be listed on the game preview page |
+| genre    | Optional | Game genre to be listed on the game preview page |
+| studio    | Optional | Game studio to be listed on the game preview page |
+| players    | Optional | Max number of players for the game to be listed on the game preview page |
+| releasedate    | Optional | Game release date in MM/DD/YYYY format to be listed on the game preview page |
+| videoid    | Optional | Youtube video ID for game trailer or preview |
+| emu_command    | Optional | Unique command to be utilized by the addon in launching the game _NOT YET IMPLEMENTED_ |
+| boxart1 to boxart10    | Optional | Game Art:  Boxarts show up in Kodi list and on the game preview page |
+| snapshot1 to snapshot10    | Optional | Game Art:  Game screenshots show up on the game preview page |
+| fanart1 to fanart10    | Optional | Game Art:  Game fan arts show up on the game preview page |
+| banner1 to banner10    | Optional | Game Art:  Game banners _NOT YET USED_ |
+| clearlogo1 to clearlogo10    | Optional | Game Art:  Game clear logos _NOT YET USED_ |
