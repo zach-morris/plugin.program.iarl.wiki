@@ -15,3 +15,4 @@ To be able to play retro games from the 'cloud', while providing the eye candy n
 ### 2. [Setup Tutorial](https://github.com/zach-morris/plugin.program.iarl/wiki/2.--IARL-Setup-Tutorial)
 ### 3. [Create your own archive list](https://github.com/zach-morris/plugin.program.iarl/wiki/3.--Archive-XML-Schema)
 ### 4. [Platform Compatibility](https://github.com/zach-morris/plugin.program.iarl/wiki/4.--Compatibility)
+### 5. [FAQ](https://github.com/zach-morris/plugin.program.iarl/wiki/5.--FAQ)
