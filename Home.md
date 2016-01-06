@@ -9,7 +9,7 @@ IARL is a [Kodi](http://kodi.tv) addon.  It will launch Games hosted on the [Int
 
 ## The goal?
 
-To be able to play retro games from the 'cloud', while providing the eye candy needed for your beautiful HTPC.
+To be able to play retro games from the 'cloud', while providing the [eye candy](http://imgur.com/a/LienD) needed for your beautiful HTPC.
 
 ### 1. [General Help](https://github.com/zach-morris/plugin.program.iarl/wiki/1.--General-Help)
 ### 2. [Setup Tutorial](https://github.com/zach-morris/plugin.program.iarl/wiki/2.--IARL-Setup-Tutorial)
