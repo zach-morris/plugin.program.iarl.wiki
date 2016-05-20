@@ -18,4 +18,4 @@ To be able to play retro games from the 'cloud', while providing the [eye candy]
 ### 5. [FAQ](https://github.com/zach-morris/plugin.program.iarl/wiki/5.--FAQ)
 
 ## Video or IARL in Action
-<iframe width="480" height="360" src="http://www.youtube.com/embed/fJ6nuyM6sOo" frameborder="0" allowfullscreen="1"> </iframe>
+<iframe src="http://www.youtube.com/embed/fJ6nuyM6sOo" frameborder="0"> </iframe>
