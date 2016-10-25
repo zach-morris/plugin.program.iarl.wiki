@@ -1,4 +1,4 @@
-Play retro games from the 'cloud', while providing eye candy for your beautiful HTPC.
+Play retro games from the 'cloud', while providing eye candy for your beautiful HTPC setup.
 
 ## What is Internet Archive ROM Launcher (IARL)
 
