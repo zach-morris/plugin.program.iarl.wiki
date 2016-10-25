@@ -16,7 +16,7 @@ Play retro games from the 'cloud', while providing the [eye candy](http://imgur.
 ### 0. [Installation](https://github.com/zach-morris/plugin.program.iarl/wiki/0.--Installation)
 ### 1. [Setup](https://github.com/zach-morris/plugin.program.iarl/wiki/2.--IARL-Setup-Tutorial)
 
-### 2. [Addon Manual](https://github.com/zach-morris/plugin.program.iarl/wiki/1.--General-Help)
+### 2. [Addon Settings](https://github.com/zach-morris/plugin.program.iarl/wiki/1.--General-Help)
 ### 3. [Create your own lists](https://github.com/zach-morris/plugin.program.iarl/wiki/3.--Archive-XML-Schema)
 ### 4. [Platform Compatibility](https://github.com/zach-morris/plugin.program.iarl/wiki/4.--Compatibility)
 ### 5. [FAQ](https://github.com/zach-morris/plugin.program.iarl/wiki/5.--FAQ)
