@@ -9,13 +9,17 @@ IARL is a [Kodi](http://kodi.tv) addon.  It will launch Games hosted on the [Int
 
 ## The goal?
 
-To be able to play retro games from the 'cloud', while providing the [eye candy](http://imgur.com/a/LienD) needed for your beautiful HTPC.
+Play retro games from the 'cloud', while providing the [eye candy](http://imgur.com/a/LienD) needed for your beautiful HTPC.
 
-### 1. [General Help](https://github.com/zach-morris/plugin.program.iarl/wiki/1.--General-Help)
-### 2. [Setup Tutorial](https://github.com/zach-morris/plugin.program.iarl/wiki/2.--IARL-Setup-Tutorial)
-### 3. [Create your own archive list](https://github.com/zach-morris/plugin.program.iarl/wiki/3.--Archive-XML-Schema)
+## Wiki Table of Contents:
+
+### 0. [Installation](https://github.com/zach-morris/plugin.program.iarl/wiki/0.--Installation)
+### 1. [Setup](https://github.com/zach-morris/plugin.program.iarl/wiki/2.--IARL-Setup-Tutorial)
+
+### 2. [Addon Manual](https://github.com/zach-morris/plugin.program.iarl/wiki/1.--General-Help)
+### 3. [Create your own lists](https://github.com/zach-morris/plugin.program.iarl/wiki/3.--Archive-XML-Schema)
 ### 4. [Platform Compatibility](https://github.com/zach-morris/plugin.program.iarl/wiki/4.--Compatibility)
 ### 5. [FAQ](https://github.com/zach-morris/plugin.program.iarl/wiki/5.--FAQ)
 
-## Video or IARL in Action
+## IARL in Action
 [![IARL](https://img.youtube.com/vi/fJ6nuyM6sOo/0.jpg)](https://www.youtube.com/watch?v=fJ6nuyM6sOo)
