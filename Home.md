@@ -1,15 +1,10 @@
 # Internet Archive ROM Launcher Wiki
 
-Are you interested in having a large game collection, but not interested in storing all that data on your computer?
-Then the Internet Archive ROM Launcher (IARL) is for you!
+Play retro games from the 'cloud', while providing the [eye candy](http://imgur.com/a/LienD) needed for your beautiful HTPC.
 
 ## What is it:
 
 IARL is a [Kodi](http://kodi.tv) addon.  It will launch Games hosted on the [Internet Archive](https://archive.org) using [RetroPlayer](http://kodi.wiki/view/Kodi_Game), or an [external emulator](http://www.libretro.com) of your choice.
-
-## The goal?
-
-Play retro games from the 'cloud', while providing the [eye candy](http://imgur.com/a/LienD) needed for your beautiful HTPC.
 
 ## Wiki Table of Contents:
 
