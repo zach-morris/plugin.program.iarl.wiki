@@ -1,6 +1,9 @@
- <p align="center">**Play retro games from the 'cloud'**
-[![IARL](https://github.com/zach-morris/iarl.media/raw/master/support/IARL_Slideshow.gif)](https://www.youtube.com/watch?v=fJ6nuyM6sOo)</p>
-<br>
+ 
+**<p align="center">Play retro games from the 'cloud'**
+
+[![IARL](https://github.com/zach-morris/iarl.media/raw/master/support/IARL_Slideshow.gif)](https://www.youtube.com/watch?v=fJ6nuyM6sOo)
+</p>
+
 ## What is Internet Archive ROM Launcher (IARL)
 
 IARL is a [Kodi](http://kodi.tv) addon.  It will launch Games hosted on the [Internet Archive](https://archive.org) using [RetroPlayer](http://kodi.wiki/view/Kodi_Game), or an [external emulator](http://www.libretro.com) of your choice.
