@@ -8,6 +8,8 @@
 
 IARL is a [Kodi](http://kodi.tv) addon.  It will launch Games hosted on the [Internet Archive](https://archive.org) using [RetroPlayer](http://kodi.wiki/view/Kodi_Game), or an [external emulator](http://www.libretro.com) of your choice.
 <br><br>
+IARL is **FREE**, as in beer.  As in no money.  As in gratis.
+<br><br>
 ## Wiki Table of Contents
 
 ### 0. [Installation](https://github.com/zach-morris/plugin.program.iarl/wiki/0.--Installation)
