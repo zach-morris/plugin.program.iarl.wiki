@@ -1,6 +1,4 @@
  
-**<p align="center">Play retro games from the 'cloud'**
-
 [![IARL](https://github.com/zach-morris/iarl.media/raw/master/support/IARL_Slideshow.gif)](https://www.youtube.com/watch?v=fJ6nuyM6sOo)
 </p>
 
